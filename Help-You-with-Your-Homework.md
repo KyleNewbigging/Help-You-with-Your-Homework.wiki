@@ -1,4 +1,3 @@
-# Help-You-with-Your-Homework
 ## Description
 This is a website designed for high school student for all the useful formulas based on the Ontario curriculum
 
